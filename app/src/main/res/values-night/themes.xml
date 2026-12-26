@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.BudsControl" parent="android:Theme.Material.NoActionBar" />
+</resources>
